@@ -181,7 +181,7 @@ For cloud deployment:
 
 ## 👨‍💻 Repository
 
-GitHub: https://github.com/Pratik1566/Drift_Detector-Project-0-
+GitHub: https://github.com/Pratik1566/Configuration-Drift-Detector.git
 
 ## 📄 License
 
